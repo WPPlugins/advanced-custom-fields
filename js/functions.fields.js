@@ -43,7 +43,7 @@ jQuery(document).ready(function($){
 		fields.append(new_field);
 		
 		new_field.find('select.type').trigger('change');
-		
+		new_field.find('input.label').focus();
 		
 		// update order numbers
 		update_order_numbers();
@@ -112,6 +112,7 @@ jQuery(document).ready(function($){
 			
 			// remove preivous field option button
 			td.find('a.field_options_button').remove();
+			_this.removeClass('options_open');
 			_this.find('div.field_options div.field_option').hide();
 			_this.find('div.field_options div.field_option [name]').attr('disabled', true);
 			
@@ -120,6 +121,9 @@ jQuery(document).ready(function($){
 			{
 				var a = $('<a class="field_options_button" href="javascript:;"></a>');
 				td.append(a);
+				
+				// all options are disabled, make the chosen one abled!
+				selected_option.find('[name]').removeAttr('disabled');
 				
 				a.click(function(){
 					if(!$(this).parents('.field').is('.options_open'))
@@ -136,34 +140,7 @@ jQuery(document).ready(function($){
 					
 					$(this).parents('.field').find('div.field_options div.field_option#'+selected+' [name]').removeAttr('disabled');
 				});
-				/*var inline_div = td.find('div.field_option#'+selected);
-				
-				
-				
-				a.click(function(){
-				
-					inline_div.attr('id','acf_inline_option');
-					
-					$.fancybox({
-						padding		: 0,
-						type				: 'inline',
-						href				: '#acf_inline_option',
-				        autoDimensions		: true,
-						overlayColor		: '#000',
-						onClosed			: function(){
-							inline_div.attr('id',selected);
-						}
-					});
-					
-				});*/
-				
 			}
-			
-			
-
-			
-			//$(this).parents('tr').find('.field_options .field_option').removeClass('open').find('[name]').attr('disabled', true);
-			//$(this).parents('tr').find('.field_options .field_option#'+selected).addClass('open').find('[name]').removeAttr('disabled');
 
 		}).trigger('change');
 
