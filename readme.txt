@@ -3,8 +3,8 @@ Contributors: Elliot Condon
 Donate link: https://www.paypal.com/au/cgi-bin/webscr?cmd=_flow&SESSION=-B2MHZ-ioHQb-z1o22AMmhjSI08rxFqQdljyfqVa1R-4QrbQWPNcfL37jYi&dispatch=5885d80a13c0db1f8e263663d3faee8d5fa8ff279e37c3d9d4e38bdbee0ede69
 Tags: custom, field, custom field, advanced, simple fields, magic fields, more fields, repeater, matrix, post, type, text, textarea, file, image, edit, admin
 Requires at least: 3.0
-Tested up to: 3.1
-Stable tag: 3.1
+Tested up to: 3.2
+Stable tag: 3.2
 
 Completely Customise your edit pages with an assortment of field types: Wysiwyg, Repeater, text, image, select, checkbox, page link, post object and more! Hide unwanted metaboxes and assign to any edit page!
 
@@ -80,6 +80,12 @@ http://support.plugins.elliotcondon.com/categories/advanced-custom-fields/
 
 
 == Changelog ==
+
+= 2.0.5 =
+* New Feature: Import / Export
+* Bug Fixed: Wysiwyg javascript conflicts
+* Bug Fixed: Wysiwyg popups conflicting with the date picker field
+* New style for the date picker field
 
 = 2.0.4 = 
 * New Addon: Options Page (available on the plugins store: http://plugins.elliotcondon.com/shop/) 
